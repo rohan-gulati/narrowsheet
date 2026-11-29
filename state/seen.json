@@ -1,17 +1,7 @@
 {
-  "issue_number": 15,
-  "last_issue_date": "2026-11-23",
+  "issue_number": 16,
+  "last_issue_date": "2026-11-29",
   "guids": {
-    "https://read.technically.dev/p/deployment-for-vibe-coders": "2026-09-27",
-    "https://unchartedterritories.tomaspueyo.com/p/japans-priorities": "2026-09-27",
-    "https://unchartedterritories.tomaspueyo.com/p/tokyo": "2026-09-27",
-    "https://www.lennysnewsletter.com/p/advanced-evals-how-to-find-and-fix": "2026-09-27",
-    "https://www.lennysnewsletter.com/p/community-wisdom-ai-doomerism-speeding": "2026-09-27",
-    "https://www.noahpinion.blog/p/four-eras-of-san-francisco-tech-culture": "2026-09-27",
-    "https://www.noahpinion.blog/p/no-you-are-not-on-indigenous-land-2b2": "2026-09-27",
-    "https://www.noahpinion.blog/p/the-problems-with-utilitarianism": "2026-09-27",
-    "https://www.thealgorithmicbridge.com/p/11-charts-the-ai-industry-doesnt": "2026-09-27",
-    "https://www.thealgorithmicbridge.com/p/there-are-no-interesting-things-there": "2026-09-27",
     "https://blog.aifutures.org/p/senate-testimony-sept-2026": "2026-10-03",
     "https://read.technically.dev/p/whats-duckdb": "2026-10-03",
     "https://unchartedterritories.tomaspueyo.com/p/how-japan-redrew-asia": "2026-10-03",
@@ -124,6 +114,17 @@
     "https://www.lennysnewsletter.com/p/community-wisdom-handling-context": "2026-11-23",
     "https://www.noahpinion.blog/p/ai-people-are-very-very-very-very": "2026-11-23",
     "https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an": "2026-11-23",
-    "https://www.thealgorithmicbridge.com/p/ai-just-cracked-the-hardest-problem": "2026-11-23"
+    "https://www.thealgorithmicbridge.com/p/ai-just-cracked-the-hardest-problem": "2026-11-23",
+    "https://contraptions.venkateshrao.com/p/from-divergence-to-liveness": "2026-11-29",
+    "https://contraptions.venkateshrao.com/p/the-future-needs-furniture": "2026-11-29",
+    "https://read.technically.dev/p/what-is-prompt-caching": "2026-11-29",
+    "https://unchartedterritories.tomaspueyo.com/p/la-reconquista-experience-history": "2026-11-29",
+    "https://unchartedterritories.tomaspueyo.com/p/the-eternal-stalling-of-the-plotless": "2026-11-29",
+    "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for": "2026-11-29",
+    "https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better": "2026-11-29",
+    "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform": "2026-11-29",
+    "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries": "2026-11-29",
+    "https://www.noahpinion.blog/p/why-the-new-right-is-failing": "2026-11-29",
+    "https://www.thealgorithmicbridge.com/p/why-ai-will-never-have-good-taste": "2026-11-29"
   }
 }
