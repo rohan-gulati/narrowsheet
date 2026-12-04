@@ -1,17 +1,7 @@
 {
-  "issue_number": 16,
-  "last_issue_date": "2026-11-29",
+  "issue_number": 17,
+  "last_issue_date": "2026-12-04",
   "guids": {
-    "https://blog.aifutures.org/p/senate-testimony-sept-2026": "2026-10-03",
-    "https://read.technically.dev/p/whats-duckdb": "2026-10-03",
-    "https://unchartedterritories.tomaspueyo.com/p/how-japan-redrew-asia": "2026-10-03",
-    "https://unchartedterritories.tomaspueyo.com/p/how-japans-geography-determined-its": "2026-10-03",
-    "https://www.lennysnewsletter.com/p/all-of-the-lenny-and-friends-summit": "2026-10-03",
-    "https://www.noahpinion.blog/p/roundup-89-it-isnt-x-its-y": "2026-10-03",
-    "https://www.noahpinion.blog/p/stop-spending-money-on-smaller-classes": "2026-10-03",
-    "https://www.noahpinion.blog/p/wheres-the-intelligence-explosion": "2026-10-03",
-    "https://www.oneusefulthing.org/p/the-dot-and-the-swarm": "2026-10-03",
-    "https://www.thealgorithmicbridge.com/p/i-have-been-writing-about-ai-for": "2026-10-03",
     "https://contraptions.venkateshrao.com/p/divergence-with-a-vengeance": "2026-10-08",
     "https://read.technically.dev/p/cloud-scaling-for-vibe-coders": "2026-10-08",
     "https://unchartedterritories.tomaspueyo.com/p/why-is-japans-population-shrinking": "2026-10-08",
@@ -125,6 +115,17 @@
     "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform": "2026-11-29",
     "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries": "2026-11-29",
     "https://www.noahpinion.blog/p/why-the-new-right-is-failing": "2026-11-29",
-    "https://www.thealgorithmicbridge.com/p/why-ai-will-never-have-good-taste": "2026-11-29"
+    "https://www.thealgorithmicbridge.com/p/why-ai-will-never-have-good-taste": "2026-11-29",
+    "https://blog.aifutures.org/p/analysis-of-limiting-pre-training": "2026-12-04",
+    "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the": "2026-12-04",
+    "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the": "2026-12-04",
+    "https://read.technically.dev/p/how-can-the-cloud-keep-up-with-agents": "2026-12-04",
+    "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone": "2026-12-04",
+    "https://www.noahpinion.blog/p/democrats-must-reject-degrowth": "2026-12-04",
+    "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before": "2026-12-04",
+    "https://www.noahpinion.blog/p/why-rabbits-0d2": "2026-12-04",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-04",
+    "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you": "2026-12-04",
+    "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier": "2026-12-04"
   }
 }
