@@ -1,17 +1,7 @@
 {
-  "issue_number": 17,
-  "last_issue_date": "2026-12-04",
+  "issue_number": 18,
+  "last_issue_date": "2026-12-09",
   "guids": {
-    "https://contraptions.venkateshrao.com/p/divergence-with-a-vengeance": "2026-10-08",
-    "https://read.technically.dev/p/cloud-scaling-for-vibe-coders": "2026-10-08",
-    "https://unchartedterritories.tomaspueyo.com/p/why-is-japans-population-shrinking": "2026-10-08",
-    "https://unchartedterritories.tomaspueyo.com/p/why-was-kyoto-japans-capital": "2026-10-08",
-    "https://www.lennysnewsletter.com/p/community-wisdom-getting-value-from": "2026-10-08",
-    "https://www.noahpinion.blog/p/the-second-trump-presidency-is-a": "2026-10-08",
-    "https://www.noahpinion.blog/p/there-is-no-indian-question": "2026-10-08",
-    "https://www.noahpinion.blog/p/what-the-ai-boom-is-doing-for-americans": "2026-10-08",
-    "https://www.thealgorithmicbridge.com/p/audience-at-a-magic-show": "2026-10-08",
-    "https://www.thealgorithmicbridge.com/p/this-wasnt-supposed-to-happen-to": "2026-10-08",
     "https://read.technically.dev/p/what-does-langchain-do": "2026-10-16",
     "https://unchartedterritories.tomaspueyo.com/p/bitcoin-is-gold-stablecoins-are-silver": "2026-10-16",
     "https://unchartedterritories.tomaspueyo.com/p/why-did-japan-rise-so-much-but-then": "2026-10-16",
@@ -126,6 +116,17 @@
     "https://www.noahpinion.blog/p/why-rabbits-0d2": "2026-12-04",
     "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-04",
     "https://www.thealgorithmicbridge.com/p/the-ai-encryption-scare-what-you": "2026-12-04",
-    "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier": "2026-12-04"
+    "https://www.thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier": "2026-12-04",
+    "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control": "2026-12-09",
+    "https://contraptions.venkateshrao.com/p/conways-mush-and-conway-monsters": "2026-12-09",
+    "https://contraptions.venkateshrao.com/p/on-dogma": "2026-12-09",
+    "https://unchartedterritories.tomaspueyo.com/p/humanoid-robots": "2026-12-09",
+    "https://unchartedterritories.tomaspueyo.com/p/the-dawn-of-magic": "2026-12-09",
+    "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy": "2026-12-09",
+    "https://www.lennysnewsletter.com/p/the-management-training-you-never": "2026-12-09",
+    "https://www.noahpinion.blog/p/a-requiem-for-bitcoin": "2026-12-09",
+    "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do": "2026-12-09",
+    "https://www.noahpinion.blog/p/america-needs-safe-subways": "2026-12-09",
+    "https://www.thealgorithmicbridge.com/p/how-google-pulled-off-an-impossible": "2026-12-09"
   }
 }
