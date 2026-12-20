@@ -1,18 +1,7 @@
 {
-  "issue_number": 19,
-  "last_issue_date": "2026-12-13",
+  "issue_number": 20,
+  "last_issue_date": "2026-12-20",
   "guids": {
-    "https://read.technically.dev/p/what-does-langchain-do": "2026-10-16",
-    "https://unchartedterritories.tomaspueyo.com/p/bitcoin-is-gold-stablecoins-are-silver": "2026-10-16",
-    "https://unchartedterritories.tomaspueyo.com/p/why-did-japan-rise-so-much-but-then": "2026-10-16",
-    "https://www.lennysnewsletter.com/p/community-wisdom-community-wisdom": "2026-10-16",
-    "https://www.lennysnewsletter.com/p/how-to-tell-if-a-startup-has-a-moat": "2026-10-16",
-    "https://www.noahpinion.blog/p/a-nobel-for-new-keynesian-macro-at": "2026-10-16",
-    "https://www.noahpinion.blog/p/ai-vs-the-railroads": "2026-10-16",
-    "https://www.noahpinion.blog/p/maybe-the-rapture-is-already-here": "2026-10-16",
-    "https://www.noahpinion.blog/p/why-donald-trump-won-in-2024": "2026-10-16",
-    "https://www.thealgorithmicbridge.com/p/the-actual-reason-why-meta-got-back": "2026-10-16",
-    "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-close-the-ai": "2026-10-16",
     "https://contraptions.venkateshrao.com/p/choose-your-own-monster": "2026-10-22",
     "https://read.technically.dev/p/whats-a-decision-model": "2026-10-22",
     "https://unchartedterritories.tomaspueyo.com/p/most-intelligence-is-search-6a0": "2026-10-22",
@@ -142,6 +131,16 @@
     "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater": "2026-12-13",
     "https://www.noahpinion.blog/p/roundup-92-china-india-and-more": "2026-12-13",
     "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese": "2026-12-13",
-    "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-little-time": "2026-12-13"
+    "https://www.thealgorithmicbridge.com/p/you-have-no-idea-how-little-time": "2026-12-13",
+    "https://contraptions.venkateshrao.com/p/a-most-gooey-monstrous-year": "2026-12-20",
+    "https://read.technically.dev/p/why-arent-ai-agents-reliable-yet": "2026-12-20",
+    "https://unchartedterritories.tomaspueyo.com/p/live-by-the-singularity": "2026-12-20",
+    "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated": "2026-12-20",
+    "https://www.lennysnewsletter.com/p/google-is-cooking": "2026-12-20",
+    "https://www.noahpinion.blog/p/america-the-adaptable-nation": "2026-12-20",
+    "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits": "2026-12-20",
+    "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology": "2026-12-20",
+    "https://www.thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even": "2026-12-20",
+    "https://www.thealgorithmicbridge.com/p/why-making-chatgpt-1000x-smarter": "2026-12-20"
   }
 }
